@@ -1,0 +1,112 @@
+{
+  "competition": "WC 2026 sweep",
+  "ranking_source": {
+    "name": "FIFA/Coca-Cola Men's World Ranking",
+    "url": "https://inside.fifa.com/fifa-world-ranking/men",
+    "api_url": "https://api.fifa.com/api/v3/rankings?gender=1&date=2026-06-11",
+    "published_date": "2026-06-11",
+    "fetched_date": "2026-06-16"
+  },
+  "participants": [
+    {
+      "name": "Alice",
+      "teams": [
+        { "input_country": "Norway", "country": "Norway", "fifa_code": "NOR", "fifa_rank": 31, "ranking_points": 1557.44 },
+        { "input_country": "Morocco", "country": "Morocco", "fifa_code": "MAR", "fifa_rank": 7, "ranking_points": 1755.1 },
+        { "input_country": "Paraguay", "country": "Paraguay", "fifa_code": "PAR", "fifa_rank": 41, "ranking_points": 1505.35 },
+        { "input_country": "Tunisia", "country": "Tunisia", "fifa_code": "TUN", "fifa_rank": 45, "ranking_points": 1476.41 },
+        { "input_country": "DR Congo", "country": "Congo DR", "fifa_code": "COD", "fifa_rank": 46, "ranking_points": 1474.43 }
+      ]
+    },
+    {
+      "name": "Ben",
+      "teams": [
+        { "input_country": "Belgium", "country": "Belgium", "fifa_code": "BEL", "fifa_rank": 9, "ranking_points": 1742.24 },
+        { "input_country": "Uruguay", "country": "Uruguay", "fifa_code": "URU", "fifa_rank": 16, "ranking_points": 1673.07 },
+        { "input_country": "Egypt", "country": "Egypt", "fifa_code": "EGY", "fifa_rank": 29, "ranking_points": 1562.37 },
+        { "input_country": "Algeria", "country": "Algeria", "fifa_code": "ALG", "fifa_rank": 28, "ranking_points": 1571.03 },
+        { "input_country": "Jordan", "country": "Jordan", "fifa_code": "JOR", "fifa_rank": 63, "ranking_points": 1387.74 }
+      ]
+    },
+    {
+      "name": "EJ",
+      "teams": [
+        { "input_country": "Spain", "country": "Spain", "fifa_code": "ESP", "fifa_rank": 2, "ranking_points": 1874.71 },
+        { "input_country": "Switzerland", "country": "Switzerland", "fifa_code": "SUI", "fifa_rank": 19, "ranking_points": 1650.06 },
+        { "input_country": "Australia", "country": "Australia", "fifa_code": "AUS", "fifa_rank": 27, "ranking_points": 1579.34 },
+        { "input_country": "Scotland", "country": "Scotland", "fifa_code": "SCO", "fifa_rank": 42, "ranking_points": 1503.34 },
+        { "input_country": "Saudi Arabia", "country": "Saudi Arabia", "fifa_code": "KSA", "fifa_rank": 61, "ranking_points": 1423.88 }
+      ]
+    },
+    {
+      "name": "Sam",
+      "teams": [
+        { "input_country": "Portugal", "country": "Portugal", "fifa_code": "POR", "fifa_rank": 5, "ranking_points": 1767.85 },
+        { "input_country": "Ecuador", "country": "Ecuador", "fifa_code": "ECU", "fifa_rank": 23, "ranking_points": 1598.52 },
+        { "input_country": "Austria", "country": "Austria", "fifa_code": "AUT", "fifa_rank": 24, "ranking_points": 1597.4 },
+        { "input_country": "Iran", "country": "IR Iran", "fifa_code": "IRN", "fifa_rank": 20, "ranking_points": 1619.58 },
+        { "input_country": "Haiti", "country": "Haiti", "fifa_code": "HAI", "fifa_rank": 83, "ranking_points": 1293.1 }
+      ]
+    },
+    {
+      "name": "Sorcha",
+      "teams": [
+        { "input_country": "England", "country": "England", "fifa_code": "ENG", "fifa_rank": 4, "ranking_points": 1828.02 },
+        { "input_country": "Senegal", "country": "Senegal", "fifa_code": "SEN", "fifa_rank": 15, "ranking_points": 1684.07 },
+        { "input_country": "South Korea", "country": "Korea Republic", "fifa_code": "KOR", "fifa_rank": 25, "ranking_points": 1591.63 },
+        { "input_country": "New Zealand", "country": "New Zealand", "fifa_code": "NZL", "fifa_rank": 85, "ranking_points": 1275.58 },
+        { "input_country": "Qatar", "country": "Qatar", "fifa_code": "QAT", "fifa_rank": 56, "ranking_points": 1450.31 }
+      ]
+    },
+    {
+      "name": "Fearghal",
+      "teams": [
+        { "input_country": "Germany", "country": "Germany", "fifa_code": "GER", "fifa_rank": 10, "ranking_points": 1735.77 },
+        { "input_country": "Colombia", "country": "Colombia", "fifa_code": "COL", "fifa_rank": 13, "ranking_points": 1698.35 },
+        { "input_country": "Turkey", "country": "Türkiye", "fifa_code": "TUR", "fifa_rank": 22, "ranking_points": 1605.73 },
+        { "input_country": "Cote d’Ivoire", "country": "Côte d'Ivoire", "fifa_code": "CIV", "fifa_rank": 33, "ranking_points": 1540.87 },
+        { "input_country": "Uzbekistan", "country": "Uzbekistan", "fifa_code": "UZB", "fifa_rank": 50, "ranking_points": 1458.73 }
+      ]
+    },
+    {
+      "name": "Romy",
+      "teams": [
+        { "input_country": "Netherlands", "country": "Netherlands", "fifa_code": "NED", "fifa_rank": 8, "ranking_points": 1753.57 },
+        { "input_country": "USA", "country": "USA", "fifa_code": "USA", "fifa_rank": 17, "ranking_points": 1671.23 },
+        { "input_country": "Czechia", "country": "Czechia", "fifa_code": "CZE", "fifa_rank": 40, "ranking_points": 1505.74 },
+        { "input_country": "Ghana", "country": "Ghana", "fifa_code": "GHA", "fifa_rank": 73, "ranking_points": 1346.88 },
+        { "input_country": "Curucao", "country": "Curaçao", "fifa_code": "CUW", "fifa_rank": 82, "ranking_points": 1294.77 }
+      ]
+    },
+    {
+      "name": "Jonathan",
+      "teams": [
+        { "input_country": "Brazil", "country": "Brazil", "fifa_code": "BRA", "fifa_rank": 6, "ranking_points": 1765.86 },
+        { "input_country": "Croatia", "country": "Croatia", "fifa_code": "CRO", "fifa_rank": 11, "ranking_points": 1714.87 },
+        { "input_country": "Bosnia", "country": "Bosnia and Herzegovina", "fifa_code": "BIH", "fifa_rank": 64, "ranking_points": 1387.22 },
+        { "input_country": "Iraq", "country": "Iraq", "fifa_code": "IRQ", "fifa_rank": 57, "ranking_points": 1446.28 },
+        { "input_country": "Curucao", "country": "Curaçao", "fifa_code": "CUW", "fifa_rank": 82, "ranking_points": 1294.77 }
+      ]
+    },
+    {
+      "name": "Caro",
+      "teams": [
+        { "input_country": "Argentina", "country": "Argentina", "fifa_code": "ARG", "fifa_rank": 1, "ranking_points": 1877.27 },
+        { "input_country": "Japan", "country": "Japan", "fifa_code": "JPN", "fifa_rank": 18, "ranking_points": 1661.58 },
+        { "input_country": "Sweden", "country": "Sweden", "fifa_code": "SWE", "fifa_rank": 38, "ranking_points": 1509.79 },
+        { "input_country": "South Africa", "country": "South Africa", "fifa_code": "RSA", "fifa_rank": 60, "ranking_points": 1428.38 },
+        { "input_country": "Cabo Verde", "country": "Cabo Verde", "fifa_code": "CPV", "fifa_rank": 67, "ranking_points": 1371.11 }
+      ]
+    },
+    {
+      "name": "Paul",
+      "teams": [
+        { "input_country": "France", "country": "France", "fifa_code": "FRA", "fifa_rank": 3, "ranking_points": 1870.7 },
+        { "input_country": "Mexico", "country": "Mexico", "fifa_code": "MEX", "fifa_rank": 14, "ranking_points": 1687.48 },
+        { "input_country": "Canada", "country": "Canada", "fifa_code": "CAN", "fifa_rank": 30, "ranking_points": 1559.48 },
+        { "input_country": "Panama", "country": "Panama", "fifa_code": "PAN", "fifa_rank": 34, "ranking_points": 1539.16 },
+        { "input_country": "Cabo Verde", "country": "Cabo Verde", "fifa_code": "CPV", "fifa_rank": 67, "ranking_points": 1371.11 }
+      ]
+    }
+  ]
+}

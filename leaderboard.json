@@ -1,0 +1,144 @@
+{
+  "leaderboard": [
+    {
+      "participant": "Alice",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Norway", "fifa_code": "NOR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Morocco", "fifa_code": "MAR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Paraguay", "fifa_code": "PAR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Tunisia", "fifa_code": "TUN", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Congo DR", "fifa_code": "COD", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Ben",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Belgium", "fifa_code": "BEL", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Uruguay", "fifa_code": "URU", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Egypt", "fifa_code": "EGY", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Algeria", "fifa_code": "ALG", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Jordan", "fifa_code": "JOR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "EJ",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Spain", "fifa_code": "ESP", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Switzerland", "fifa_code": "SUI", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Australia", "fifa_code": "AUS", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Scotland", "fifa_code": "SCO", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Saudi Arabia", "fifa_code": "KSA", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Sam",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Portugal", "fifa_code": "POR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Ecuador", "fifa_code": "ECU", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Austria", "fifa_code": "AUT", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "IR Iran", "fifa_code": "IRN", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Haiti", "fifa_code": "HAI", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Sorcha",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "England", "fifa_code": "ENG", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Senegal", "fifa_code": "SEN", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Korea Republic", "fifa_code": "KOR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "New Zealand", "fifa_code": "NZL", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Qatar", "fifa_code": "QAT", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Fearghal",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Germany", "fifa_code": "GER", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Colombia", "fifa_code": "COL", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Türkiye", "fifa_code": "TUR", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Côte d'Ivoire", "fifa_code": "CIV", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Uzbekistan", "fifa_code": "UZB", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Romy",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Netherlands", "fifa_code": "NED", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "USA", "fifa_code": "USA", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Czechia", "fifa_code": "CZE", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Ghana", "fifa_code": "GHA", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Curaçao", "fifa_code": "CUW", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Jonathan",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Brazil", "fifa_code": "BRA", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Croatia", "fifa_code": "CRO", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Bosnia and Herzegovina", "fifa_code": "BIH", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Iraq", "fifa_code": "IRQ", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Curaçao", "fifa_code": "CUW", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Caro",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "Argentina", "fifa_code": "ARG", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Japan", "fifa_code": "JPN", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Sweden", "fifa_code": "SWE", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "South Africa", "fifa_code": "RSA", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Cabo Verde", "fifa_code": "CPV", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    },
+    {
+      "participant": "Paul",
+      "position": null,
+      "previous_position": null,
+      "movement": 0,
+      "total_points": 0,
+      "teams": [
+        { "country": "France", "fifa_code": "FRA", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Mexico", "fifa_code": "MEX", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Canada", "fifa_code": "CAN", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Panama", "fifa_code": "PAN", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 },
+        { "country": "Cabo Verde", "fifa_code": "CPV", "points": 0, "matches_played": 0, "wins": 0, "red_cards": 0, "goals_against": 0, "golden_boat": 0, "golden_ball": 0, "most_gpg": 0, "top_scorer": 0, "pen_wins": 0 }
+      ]
+    }
+  ]
+}
