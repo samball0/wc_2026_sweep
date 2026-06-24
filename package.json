@@ -1,0 +1,17 @@
+{
+  "name": "wc-2026-sweep",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "main": "vite build --ssr scripts/main.ts --outDir .scripts/main --emptyOutDir && node .scripts/main/main.js",
+    "dev": "npm run main && vite --host 127.0.0.1",
+    "build": "npm run main && tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "update:leaderboard": "vite build --ssr scripts/updateLeaderboardCli.ts --outDir .scripts/update-leaderboard --emptyOutDir && node .scripts/update-leaderboard/updateLeaderboardCli.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vite": "^5.4.11"
+  }
+}

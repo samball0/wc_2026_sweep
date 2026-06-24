@@ -1,0 +1,1564 @@
+{
+  "matches": [
+    {
+      "event_id": "760415",
+      "kickoff": "2026-06-11T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "MEX",
+          "country": "Mexico"
+        },
+        {
+          "fifa_code": "RSA",
+          "country": "South Africa"
+        }
+      ]
+    },
+    {
+      "event_id": "760414",
+      "kickoff": "2026-06-12T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "KOR",
+          "country": "South Korea"
+        },
+        {
+          "fifa_code": "CZE",
+          "country": "Czechia"
+        }
+      ]
+    },
+    {
+      "event_id": "760416",
+      "kickoff": "2026-06-12T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CAN",
+          "country": "Canada"
+        },
+        {
+          "fifa_code": "BIH",
+          "country": "Bosnia-Herzegovina"
+        }
+      ]
+    },
+    {
+      "event_id": "760417",
+      "kickoff": "2026-06-13T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "USA",
+          "country": "United States"
+        },
+        {
+          "fifa_code": "PAR",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "event_id": "760420",
+      "kickoff": "2026-06-13T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "QAT",
+          "country": "Qatar"
+        },
+        {
+          "fifa_code": "SUI",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "event_id": "760419",
+      "kickoff": "2026-06-13T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "BRA",
+          "country": "Brazil"
+        },
+        {
+          "fifa_code": "MAR",
+          "country": "Morocco"
+        }
+      ]
+    },
+    {
+      "event_id": "760418",
+      "kickoff": "2026-06-14T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "HAI",
+          "country": "Haiti"
+        },
+        {
+          "fifa_code": "SCO",
+          "country": "Scotland"
+        }
+      ]
+    },
+    {
+      "event_id": "760421",
+      "kickoff": "2026-06-14T04:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "AUS",
+          "country": "Australia"
+        },
+        {
+          "fifa_code": "TUR",
+          "country": "Türkiye"
+        }
+      ]
+    },
+    {
+      "event_id": "760422",
+      "kickoff": "2026-06-14T17:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "GER",
+          "country": "Germany"
+        },
+        {
+          "fifa_code": "CUW",
+          "country": "Curaçao"
+        }
+      ]
+    },
+    {
+      "event_id": "760425",
+      "kickoff": "2026-06-14T20:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "NED",
+          "country": "Netherlands"
+        },
+        {
+          "fifa_code": "JPN",
+          "country": "Japan"
+        }
+      ]
+    },
+    {
+      "event_id": "760423",
+      "kickoff": "2026-06-14T23:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CIV",
+          "country": "Ivory Coast"
+        },
+        {
+          "fifa_code": "ECU",
+          "country": "Ecuador"
+        }
+      ]
+    },
+    {
+      "event_id": "760424",
+      "kickoff": "2026-06-15T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "SWE",
+          "country": "Sweden"
+        },
+        {
+          "fifa_code": "TUN",
+          "country": "Tunisia"
+        }
+      ]
+    },
+    {
+      "event_id": "760428",
+      "kickoff": "2026-06-15T16:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ESP",
+          "country": "Spain"
+        },
+        {
+          "fifa_code": "CPV",
+          "country": "Cape Verde"
+        }
+      ]
+    },
+    {
+      "event_id": "760426",
+      "kickoff": "2026-06-15T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "BEL",
+          "country": "Belgium"
+        },
+        {
+          "fifa_code": "EGY",
+          "country": "Egypt"
+        }
+      ]
+    },
+    {
+      "event_id": "760429",
+      "kickoff": "2026-06-15T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "KSA",
+          "country": "Saudi Arabia"
+        },
+        {
+          "fifa_code": "URU",
+          "country": "Uruguay"
+        }
+      ]
+    },
+    {
+      "event_id": "760427",
+      "kickoff": "2026-06-16T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "IRN",
+          "country": "Iran"
+        },
+        {
+          "fifa_code": "NZL",
+          "country": "New Zealand"
+        }
+      ]
+    },
+    {
+      "event_id": "760432",
+      "kickoff": "2026-06-16T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "FRA",
+          "country": "France"
+        },
+        {
+          "fifa_code": "SEN",
+          "country": "Senegal"
+        }
+      ]
+    },
+    {
+      "event_id": "760430",
+      "kickoff": "2026-06-16T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "IRQ",
+          "country": "Iraq"
+        },
+        {
+          "fifa_code": "NOR",
+          "country": "Norway"
+        }
+      ]
+    },
+    {
+      "event_id": "760433",
+      "kickoff": "2026-06-17T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ARG",
+          "country": "Argentina"
+        },
+        {
+          "fifa_code": "ALG",
+          "country": "Algeria"
+        }
+      ]
+    },
+    {
+      "event_id": "760431",
+      "kickoff": "2026-06-17T04:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "AUT",
+          "country": "Austria"
+        },
+        {
+          "fifa_code": "JOR",
+          "country": "Jordan"
+        }
+      ]
+    },
+    {
+      "event_id": "760435",
+      "kickoff": "2026-06-17T17:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "POR",
+          "country": "Portugal"
+        },
+        {
+          "fifa_code": "COD",
+          "country": "Congo DR"
+        }
+      ]
+    },
+    {
+      "event_id": "760437",
+      "kickoff": "2026-06-17T20:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ENG",
+          "country": "England"
+        },
+        {
+          "fifa_code": "CRO",
+          "country": "Croatia"
+        }
+      ]
+    },
+    {
+      "event_id": "760434",
+      "kickoff": "2026-06-17T23:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "GHA",
+          "country": "Ghana"
+        },
+        {
+          "fifa_code": "PAN",
+          "country": "Panama"
+        }
+      ]
+    },
+    {
+      "event_id": "760436",
+      "kickoff": "2026-06-18T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "UZB",
+          "country": "Uzbekistan"
+        },
+        {
+          "fifa_code": "COL",
+          "country": "Colombia"
+        }
+      ]
+    },
+    {
+      "event_id": "760438",
+      "kickoff": "2026-06-18T16:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CZE",
+          "country": "Czechia"
+        },
+        {
+          "fifa_code": "RSA",
+          "country": "South Africa"
+        }
+      ]
+    },
+    {
+      "event_id": "760439",
+      "kickoff": "2026-06-18T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "SUI",
+          "country": "Switzerland"
+        },
+        {
+          "fifa_code": "BIH",
+          "country": "Bosnia-Herzegovina"
+        }
+      ]
+    },
+    {
+      "event_id": "760440",
+      "kickoff": "2026-06-18T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CAN",
+          "country": "Canada"
+        },
+        {
+          "fifa_code": "QAT",
+          "country": "Qatar"
+        }
+      ]
+    },
+    {
+      "event_id": "760441",
+      "kickoff": "2026-06-19T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "MEX",
+          "country": "Mexico"
+        },
+        {
+          "fifa_code": "KOR",
+          "country": "South Korea"
+        }
+      ]
+    },
+    {
+      "event_id": "760442",
+      "kickoff": "2026-06-19T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "USA",
+          "country": "United States"
+        },
+        {
+          "fifa_code": "AUS",
+          "country": "Australia"
+        }
+      ]
+    },
+    {
+      "event_id": "760445",
+      "kickoff": "2026-06-19T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "SCO",
+          "country": "Scotland"
+        },
+        {
+          "fifa_code": "MAR",
+          "country": "Morocco"
+        }
+      ]
+    },
+    {
+      "event_id": "760444",
+      "kickoff": "2026-06-20T00:30Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "BRA",
+          "country": "Brazil"
+        },
+        {
+          "fifa_code": "HAI",
+          "country": "Haiti"
+        }
+      ]
+    },
+    {
+      "event_id": "760443",
+      "kickoff": "2026-06-20T03:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "TUR",
+          "country": "Türkiye"
+        },
+        {
+          "fifa_code": "PAR",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "event_id": "760447",
+      "kickoff": "2026-06-20T17:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "NED",
+          "country": "Netherlands"
+        },
+        {
+          "fifa_code": "SWE",
+          "country": "Sweden"
+        }
+      ]
+    },
+    {
+      "event_id": "760448",
+      "kickoff": "2026-06-20T20:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "GER",
+          "country": "Germany"
+        },
+        {
+          "fifa_code": "CIV",
+          "country": "Ivory Coast"
+        }
+      ]
+    },
+    {
+      "event_id": "760446",
+      "kickoff": "2026-06-21T00:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ECU",
+          "country": "Ecuador"
+        },
+        {
+          "fifa_code": "CUW",
+          "country": "Curaçao"
+        }
+      ]
+    },
+    {
+      "event_id": "760449",
+      "kickoff": "2026-06-21T04:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "TUN",
+          "country": "Tunisia"
+        },
+        {
+          "fifa_code": "JPN",
+          "country": "Japan"
+        }
+      ]
+    },
+    {
+      "event_id": "760453",
+      "kickoff": "2026-06-21T16:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ESP",
+          "country": "Spain"
+        },
+        {
+          "fifa_code": "KSA",
+          "country": "Saudi Arabia"
+        }
+      ]
+    },
+    {
+      "event_id": "760451",
+      "kickoff": "2026-06-21T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "BEL",
+          "country": "Belgium"
+        },
+        {
+          "fifa_code": "IRN",
+          "country": "Iran"
+        }
+      ]
+    },
+    {
+      "event_id": "760450",
+      "kickoff": "2026-06-21T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "URU",
+          "country": "Uruguay"
+        },
+        {
+          "fifa_code": "CPV",
+          "country": "Cape Verde"
+        }
+      ]
+    },
+    {
+      "event_id": "760452",
+      "kickoff": "2026-06-22T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "NZL",
+          "country": "New Zealand"
+        },
+        {
+          "fifa_code": "EGY",
+          "country": "Egypt"
+        }
+      ]
+    },
+    {
+      "event_id": "760456",
+      "kickoff": "2026-06-22T17:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ARG",
+          "country": "Argentina"
+        },
+        {
+          "fifa_code": "AUT",
+          "country": "Austria"
+        }
+      ]
+    },
+    {
+      "event_id": "760457",
+      "kickoff": "2026-06-22T21:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "FRA",
+          "country": "France"
+        },
+        {
+          "fifa_code": "IRQ",
+          "country": "Iraq"
+        }
+      ]
+    },
+    {
+      "event_id": "760454",
+      "kickoff": "2026-06-23T00:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "NOR",
+          "country": "Norway"
+        },
+        {
+          "fifa_code": "SEN",
+          "country": "Senegal"
+        }
+      ]
+    },
+    {
+      "event_id": "760455",
+      "kickoff": "2026-06-23T03:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "JOR",
+          "country": "Jordan"
+        },
+        {
+          "fifa_code": "ALG",
+          "country": "Algeria"
+        }
+      ]
+    },
+    {
+      "event_id": "760461",
+      "kickoff": "2026-06-23T17:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "POR",
+          "country": "Portugal"
+        },
+        {
+          "fifa_code": "UZB",
+          "country": "Uzbekistan"
+        }
+      ]
+    },
+    {
+      "event_id": "760458",
+      "kickoff": "2026-06-23T20:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ENG",
+          "country": "England"
+        },
+        {
+          "fifa_code": "GHA",
+          "country": "Ghana"
+        }
+      ]
+    },
+    {
+      "event_id": "760460",
+      "kickoff": "2026-06-23T23:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "PAN",
+          "country": "Panama"
+        },
+        {
+          "fifa_code": "CRO",
+          "country": "Croatia"
+        }
+      ]
+    },
+    {
+      "event_id": "760459",
+      "kickoff": "2026-06-24T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "COL",
+          "country": "Colombia"
+        },
+        {
+          "fifa_code": "COD",
+          "country": "Congo DR"
+        }
+      ]
+    },
+    {
+      "event_id": "760462",
+      "kickoff": "2026-06-24T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "BIH",
+          "country": "Bosnia-Herzegovina"
+        },
+        {
+          "fifa_code": "QAT",
+          "country": "Qatar"
+        }
+      ]
+    },
+    {
+      "event_id": "760463",
+      "kickoff": "2026-06-24T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "SUI",
+          "country": "Switzerland"
+        },
+        {
+          "fifa_code": "CAN",
+          "country": "Canada"
+        }
+      ]
+    },
+    {
+      "event_id": "760464",
+      "kickoff": "2026-06-24T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "MAR",
+          "country": "Morocco"
+        },
+        {
+          "fifa_code": "HAI",
+          "country": "Haiti"
+        }
+      ]
+    },
+    {
+      "event_id": "760465",
+      "kickoff": "2026-06-24T22:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "SCO",
+          "country": "Scotland"
+        },
+        {
+          "fifa_code": "BRA",
+          "country": "Brazil"
+        }
+      ]
+    },
+    {
+      "event_id": "760467",
+      "kickoff": "2026-06-25T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CZE",
+          "country": "Czechia"
+        },
+        {
+          "fifa_code": "MEX",
+          "country": "Mexico"
+        }
+      ]
+    },
+    {
+      "event_id": "760466",
+      "kickoff": "2026-06-25T01:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "RSA",
+          "country": "South Africa"
+        },
+        {
+          "fifa_code": "KOR",
+          "country": "South Korea"
+        }
+      ]
+    },
+    {
+      "event_id": "760473",
+      "kickoff": "2026-06-25T20:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CUW",
+          "country": "Curaçao"
+        },
+        {
+          "fifa_code": "CIV",
+          "country": "Ivory Coast"
+        }
+      ]
+    },
+    {
+      "event_id": "760468",
+      "kickoff": "2026-06-25T20:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ECU",
+          "country": "Ecuador"
+        },
+        {
+          "fifa_code": "GER",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "event_id": "760471",
+      "kickoff": "2026-06-25T23:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "JPN",
+          "country": "Japan"
+        },
+        {
+          "fifa_code": "SWE",
+          "country": "Sweden"
+        }
+      ]
+    },
+    {
+      "event_id": "760472",
+      "kickoff": "2026-06-25T23:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "TUN",
+          "country": "Tunisia"
+        },
+        {
+          "fifa_code": "NED",
+          "country": "Netherlands"
+        }
+      ]
+    },
+    {
+      "event_id": "760469",
+      "kickoff": "2026-06-26T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "PAR",
+          "country": "Paraguay"
+        },
+        {
+          "fifa_code": "AUS",
+          "country": "Australia"
+        }
+      ]
+    },
+    {
+      "event_id": "760470",
+      "kickoff": "2026-06-26T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "TUR",
+          "country": "Türkiye"
+        },
+        {
+          "fifa_code": "USA",
+          "country": "United States"
+        }
+      ]
+    },
+    {
+      "event_id": "760475",
+      "kickoff": "2026-06-26T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "NOR",
+          "country": "Norway"
+        },
+        {
+          "fifa_code": "FRA",
+          "country": "France"
+        }
+      ]
+    },
+    {
+      "event_id": "760474",
+      "kickoff": "2026-06-26T19:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "SEN",
+          "country": "Senegal"
+        },
+        {
+          "fifa_code": "IRQ",
+          "country": "Iraq"
+        }
+      ]
+    },
+    {
+      "event_id": "760478",
+      "kickoff": "2026-06-27T00:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CPV",
+          "country": "Cape Verde"
+        },
+        {
+          "fifa_code": "KSA",
+          "country": "Saudi Arabia"
+        }
+      ]
+    },
+    {
+      "event_id": "760479",
+      "kickoff": "2026-06-27T00:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "URU",
+          "country": "Uruguay"
+        },
+        {
+          "fifa_code": "ESP",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "event_id": "760476",
+      "kickoff": "2026-06-27T03:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "EGY",
+          "country": "Egypt"
+        },
+        {
+          "fifa_code": "IRN",
+          "country": "Iran"
+        }
+      ]
+    },
+    {
+      "event_id": "760477",
+      "kickoff": "2026-06-27T03:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "NZL",
+          "country": "New Zealand"
+        },
+        {
+          "fifa_code": "BEL",
+          "country": "Belgium"
+        }
+      ]
+    },
+    {
+      "event_id": "760480",
+      "kickoff": "2026-06-27T21:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "CRO",
+          "country": "Croatia"
+        },
+        {
+          "fifa_code": "GHA",
+          "country": "Ghana"
+        }
+      ]
+    },
+    {
+      "event_id": "760485",
+      "kickoff": "2026-06-27T21:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "PAN",
+          "country": "Panama"
+        },
+        {
+          "fifa_code": "ENG",
+          "country": "England"
+        }
+      ]
+    },
+    {
+      "event_id": "760481",
+      "kickoff": "2026-06-27T23:30Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "COL",
+          "country": "Colombia"
+        },
+        {
+          "fifa_code": "POR",
+          "country": "Portugal"
+        }
+      ]
+    },
+    {
+      "event_id": "760482",
+      "kickoff": "2026-06-27T23:30Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "COD",
+          "country": "Congo DR"
+        },
+        {
+          "fifa_code": "UZB",
+          "country": "Uzbekistan"
+        }
+      ]
+    },
+    {
+      "event_id": "760484",
+      "kickoff": "2026-06-28T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "ALG",
+          "country": "Algeria"
+        },
+        {
+          "fifa_code": "AUT",
+          "country": "Austria"
+        }
+      ]
+    },
+    {
+      "event_id": "760483",
+      "kickoff": "2026-06-28T02:00Z",
+      "stage": "group-stage",
+      "teams": [
+        {
+          "fifa_code": "JOR",
+          "country": "Jordan"
+        },
+        {
+          "fifa_code": "ARG",
+          "country": "Argentina"
+        }
+      ]
+    },
+    {
+      "event_id": "760486",
+      "kickoff": "2026-06-28T19:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "2A",
+          "country": "Group A 2nd Place"
+        },
+        {
+          "fifa_code": "2B",
+          "country": "Group B 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760487",
+      "kickoff": "2026-06-29T17:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1C",
+          "country": "Group C Winner"
+        },
+        {
+          "fifa_code": "2F",
+          "country": "Group F 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760489",
+      "kickoff": "2026-06-29T20:30Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "GER",
+          "country": "Germany"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group A/B/C/D/F"
+        }
+      ]
+    },
+    {
+      "event_id": "760488",
+      "kickoff": "2026-06-30T01:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1F",
+          "country": "Group F Winner"
+        },
+        {
+          "fifa_code": "2C",
+          "country": "Group C 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760490",
+      "kickoff": "2026-06-30T17:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "2E",
+          "country": "Group E 2nd Place"
+        },
+        {
+          "fifa_code": "2I",
+          "country": "Group I 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760492",
+      "kickoff": "2026-06-30T21:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1I",
+          "country": "Group I Winner"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group C/D/F/G/H"
+        }
+      ]
+    },
+    {
+      "event_id": "760491",
+      "kickoff": "2026-07-01T01:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "MEX",
+          "country": "Mexico"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group C/E/F/H/I"
+        }
+      ]
+    },
+    {
+      "event_id": "760495",
+      "kickoff": "2026-07-01T16:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1L",
+          "country": "Group L Winner"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group E/H/I/J/K"
+        }
+      ]
+    },
+    {
+      "event_id": "760493",
+      "kickoff": "2026-07-01T20:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1G",
+          "country": "Group G Winner"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group A/E/H/I/J"
+        }
+      ]
+    },
+    {
+      "event_id": "760494",
+      "kickoff": "2026-07-02T00:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "USA",
+          "country": "United States"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group B/E/F/I/J"
+        }
+      ]
+    },
+    {
+      "event_id": "760497",
+      "kickoff": "2026-07-02T19:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1H",
+          "country": "Group H Winner"
+        },
+        {
+          "fifa_code": "2J",
+          "country": "Group J 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760496",
+      "kickoff": "2026-07-02T23:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "2K",
+          "country": "Group K 2nd Place"
+        },
+        {
+          "fifa_code": "2L",
+          "country": "Group L 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760498",
+      "kickoff": "2026-07-03T03:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1B",
+          "country": "Group B Winner"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group E/F/G/I/J"
+        }
+      ]
+    },
+    {
+      "event_id": "760499",
+      "kickoff": "2026-07-03T18:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "2D",
+          "country": "Group D 2nd Place"
+        },
+        {
+          "fifa_code": "2G",
+          "country": "Group G 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760500",
+      "kickoff": "2026-07-03T22:00Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1J",
+          "country": "Group J Winner"
+        },
+        {
+          "fifa_code": "2H",
+          "country": "Group H 2nd Place"
+        }
+      ]
+    },
+    {
+      "event_id": "760501",
+      "kickoff": "2026-07-04T01:30Z",
+      "stage": "round-of-32",
+      "teams": [
+        {
+          "fifa_code": "1K",
+          "country": "Group K Winner"
+        },
+        {
+          "fifa_code": "3RD",
+          "country": "Third Place Group D/E/I/J/L"
+        }
+      ]
+    },
+    {
+      "event_id": "760502",
+      "kickoff": "2026-07-04T17:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 1 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 3 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760503",
+      "kickoff": "2026-07-04T21:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 2 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 5 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760504",
+      "kickoff": "2026-07-05T20:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 4 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 6 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760505",
+      "kickoff": "2026-07-06T00:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 7 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 8 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760506",
+      "kickoff": "2026-07-06T19:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 11 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 12 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760507",
+      "kickoff": "2026-07-07T00:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 9 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 10 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760509",
+      "kickoff": "2026-07-07T16:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 14 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 16 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760508",
+      "kickoff": "2026-07-07T20:00Z",
+      "stage": "round-of-16",
+      "teams": [
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 13 Winner"
+        },
+        {
+          "fifa_code": "RD32",
+          "country": "Round of 32 15 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760510",
+      "kickoff": "2026-07-09T20:00Z",
+      "stage": "quarterfinals",
+      "teams": [
+        {
+          "fifa_code": "RD16 W1",
+          "country": "Round of 16 1 Winner"
+        },
+        {
+          "fifa_code": "RD16 W2",
+          "country": "Round of 16 2 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760511",
+      "kickoff": "2026-07-10T19:00Z",
+      "stage": "quarterfinals",
+      "teams": [
+        {
+          "fifa_code": "RD16 W5",
+          "country": "Round of 16 5 Winner"
+        },
+        {
+          "fifa_code": "RD16 W6",
+          "country": "Round of 16 6 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760512",
+      "kickoff": "2026-07-11T21:00Z",
+      "stage": "quarterfinals",
+      "teams": [
+        {
+          "fifa_code": "RD16 W3",
+          "country": "Round of 16 3 Winner"
+        },
+        {
+          "fifa_code": "RD16 W4",
+          "country": "Round of 16 4 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760513",
+      "kickoff": "2026-07-12T01:00Z",
+      "stage": "quarterfinals",
+      "teams": [
+        {
+          "fifa_code": "RD16 W7",
+          "country": "Round of 16 7 Winner"
+        },
+        {
+          "fifa_code": "RD16 W8",
+          "country": "Round of 16 8 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760514",
+      "kickoff": "2026-07-14T19:00Z",
+      "stage": "semifinals",
+      "teams": [
+        {
+          "fifa_code": "QFW1",
+          "country": "Quarterfinal 1 Winner"
+        },
+        {
+          "fifa_code": "QFW2",
+          "country": "Quarterfinal 2 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760515",
+      "kickoff": "2026-07-15T19:00Z",
+      "stage": "semifinals",
+      "teams": [
+        {
+          "fifa_code": "QFW3",
+          "country": "Quarterfinal 3 Winner"
+        },
+        {
+          "fifa_code": "QW4",
+          "country": "Quarterfinal 4 Winner"
+        }
+      ]
+    },
+    {
+      "event_id": "760516",
+      "kickoff": "2026-07-18T21:00Z",
+      "stage": "3rd-place-match",
+      "teams": [
+        {
+          "fifa_code": "SF L1",
+          "country": "Semifinal 1 Loser"
+        },
+        {
+          "fifa_code": "SF L2",
+          "country": "Semifinal 2 Loser"
+        }
+      ]
+    },
+    {
+      "event_id": "760517",
+      "kickoff": "2026-07-19T19:00Z",
+      "stage": "final",
+      "teams": [
+        {
+          "fifa_code": "SFW1",
+          "country": "Semifinal 1 Winner"
+        },
+        {
+          "fifa_code": "SFW2",
+          "country": "Semifinal 2 Winner"
+        }
+      ]
+    }
+  ]
+}
