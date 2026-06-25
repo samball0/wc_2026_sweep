@@ -5,6 +5,7 @@ export const SCORING_VALUES = {
   redCard: 1,
   worldCupWinner: 10,
   zeroGroupPoints: 5,
+  roundOf32: 2,
   mostGoalsAgainst: 3,
   topScorer: 3,
   goldenBall: 3,
@@ -17,6 +18,7 @@ export type ScoringMetricKey =
   | "redCards"
   | "worldCupWinner"
   | "zeroGroupPoints"
+  | "roundOf32"
   | "mostGoalsAgainst"
   | "topScorer"
   | "goldenBall"
@@ -34,6 +36,7 @@ export type TeamScoringInput = {
   groupPoints?: number;
   tournamentComplete?: boolean;
   isWorldCupWinner?: boolean;
+  hasReachedRoundOf32?: boolean;
   hasMostGoalsAgainst?: boolean;
   hasTopScorer?: boolean;
   hasGoldenBallWinner?: boolean;
@@ -70,6 +73,8 @@ export type LeaderboardTeamRow = {
   goals_against: number;
   golden_boot?: number;
   golden_ball: number;
+  round_of_32: number;
+  most_goals_against: number;
   most_gpg: number;
   pen_wins: number;
 };
@@ -114,6 +119,10 @@ export function calculateTeamPoints(
     zeroGroupPoints: metric(
       input.tournamentComplete && input.groupPoints === 0 ? 1 : 0,
       SCORING_VALUES.zeroGroupPoints
+    ),
+    roundOf32: metric(
+      input.hasReachedRoundOf32 ? 1 : 0,
+      SCORING_VALUES.roundOf32
     ),
     mostGoalsAgainst: metric(
       input.hasMostGoalsAgainst ? 1 : 0,
@@ -363,6 +372,8 @@ function applyBreakdownToTeamRow(
     goals_against: breakdown.goalsAgainst,
     golden_boot: goldenBootCount,
     golden_ball: breakdown.metrics.goldenBall.count,
+    round_of_32: breakdown.metrics.roundOf32.count,
+    most_goals_against: breakdown.metrics.mostGoalsAgainst.count,
     most_gpg: breakdown.metrics.mostGoalsPerGame.count,
     pen_wins: breakdown.penaltyShootoutWins,
   };
@@ -405,8 +416,10 @@ function teamRowToScoringInput(team: LeaderboardTeamRow): TeamScoringInput {
     goalsFor: 0,
     goalsAgainst: team.goals_against,
     penaltyShootoutWins: team.pen_wins,
+    hasReachedRoundOf32: team.round_of_32 > 0,
     hasTopScorer: (team.golden_boot ?? 0) > 0,
     hasGoldenBallWinner: team.golden_ball > 0,
+    hasMostGoalsAgainst: team.most_goals_against > 0,
     hasMostGoalsPerGame: team.most_gpg > 0,
   };
 }

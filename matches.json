@@ -4,7 +4,7 @@
     "provider": "espn",
     "league": "fifa.world"
   },
-  "updated_at": "2026-06-24T18:05:48.929Z",
+  "updated_at": "2026-06-25T19:02:33.359Z",
   "matches": [
     {
       "eventId": "760415",
@@ -9786,6 +9786,1289 @@
       "headline": "Muñoz scored in the 76th minute after the Colombians had been held back by a strong performance from Congo DR goalkeeper Lionel Mpasi. ",
       "kickoff": "2026-06-24T02:00Z",
       "stored_at": "2026-06-24T15:54:10.027Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760462",
+      "date": "2026-06-24T19:00Z",
+      "name": "Qatar at Bosnia-Herzegovina",
+      "shortName": "QAT @ BIH",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "Lumen Field",
+        "city": "Seattle, Washington",
+        "country": "USA"
+      },
+      "teams": [
+        {
+          "espnTeamId": "452",
+          "fifaCode": "BIH",
+          "displayName": "Bosnia-Herzegovina",
+          "homeAway": "home",
+          "score": 3,
+          "winner": true,
+          "goalsFor": 3,
+          "goalsAgainst": 1,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "4398",
+          "fifaCode": "QAT",
+          "displayName": "Qatar",
+          "homeAway": "away",
+          "score": 1,
+          "winner": false,
+          "goalsFor": 1,
+          "goalsAgainst": 3,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 1707,
+            "displayValue": "29'"
+          },
+          "team": {
+            "id": "452"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "391034",
+              "displayName": "Kerim Alajbegovic",
+              "shortName": "K. Alajbegovic",
+              "fullName": "Kerim Alajbegovic",
+              "jersey": "19",
+              "team": {
+                "id": "452"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/391034/kerim-alajbegovic",
+                  "isHidden": false
+                }
+              ],
+              "position": "LM"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "97",
+            "text": "Own Goal"
+          },
+          "clock": {
+            "value": 2014,
+            "displayValue": "34'"
+          },
+          "team": {
+            "id": "452"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": true,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "310372",
+              "displayName": "Mahmoud Abunada",
+              "shortName": "M. Abunada",
+              "fullName": "Mahmoud Abunada",
+              "jersey": "1",
+              "team": {
+                "id": "4398"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/310372/mahmoud-abunada",
+                  "isHidden": false
+                }
+              ],
+              "position": "G"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 2510,
+            "displayValue": "42'"
+          },
+          "team": {
+            "id": "4398"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "236586",
+              "displayName": "Hassan Al-Haydos",
+              "shortName": "H. Al-Haydos",
+              "fullName": "Hassan Al-Haydos",
+              "jersey": "10",
+              "team": {
+                "id": "4398"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/236586/hassan-al-haydos",
+                  "isHidden": false
+                }
+              ],
+              "position": "LF"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 4788,
+            "displayValue": "80'"
+          },
+          "team": {
+            "id": "452"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "414676",
+              "displayName": "Ermin Mahmic",
+              "shortName": "E. Mahmic",
+              "fullName": "Ermin Mahmic",
+              "jersey": "26",
+              "team": {
+                "id": "452"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/414676/ermin-mahmic",
+                  "isHidden": false
+                }
+              ],
+              "position": "SUB"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": "With the victory, third-place Bosnia-Herzegovina are more than likely to advance to the round of 32 in the expanded field -- and their likely opponent would be one of the tournaments co-hosts in the United States.",
+      "kickoff": "2026-06-24T19:00Z",
+      "stored_at": "2026-06-25T11:13:19.744Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760463",
+      "date": "2026-06-24T19:00Z",
+      "name": "Canada at Switzerland",
+      "shortName": "CAN @ SUI",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "BC Place",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      "teams": [
+        {
+          "espnTeamId": "475",
+          "fifaCode": "SUI",
+          "displayName": "Switzerland",
+          "homeAway": "home",
+          "score": 2,
+          "winner": true,
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "206",
+          "fifaCode": "CAN",
+          "displayName": "Canada",
+          "homeAway": "away",
+          "score": 1,
+          "winner": false,
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 2739,
+            "displayValue": "46'"
+          },
+          "team": {
+            "id": "475"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "259513",
+              "displayName": "Rubén Vargas",
+              "shortName": "R. Vargas",
+              "fullName": "Rubén Vargas",
+              "jersey": "17",
+              "team": {
+                "id": "475"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/259513/ruben-vargas",
+                  "isHidden": false
+                }
+              ],
+              "position": "AM-L"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 3384,
+            "displayValue": "57'"
+          },
+          "team": {
+            "id": "475"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "386992",
+              "displayName": "Johan Manzambi",
+              "shortName": "J. Manzambi",
+              "fullName": "Johan Manzambi",
+              "jersey": "9",
+              "team": {
+                "id": "475"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/386992/johan-manzambi",
+                  "isHidden": false
+                }
+              ],
+              "position": "AM"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "173",
+            "text": "Goal - Volley"
+          },
+          "clock": {
+            "value": 4511,
+            "displayValue": "76'"
+          },
+          "team": {
+            "id": "206"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "318522",
+              "displayName": "Promise David",
+              "shortName": "P. David",
+              "fullName": "Promise David",
+              "jersey": "24",
+              "team": {
+                "id": "206"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/318522/promise-david",
+                  "isHidden": false
+                }
+              ],
+              "position": "SUB"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": "Breel Embolo helped to dash co-hosts Canada's hopes of a last-32 clash on home soil as unbeaten Switzerland clinched top spot in Group B with a 2-1 victory in Vancouver.",
+      "kickoff": "2026-06-24T19:00Z",
+      "stored_at": "2026-06-25T11:13:19.744Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760464",
+      "date": "2026-06-24T22:00Z",
+      "name": "Haiti at Morocco",
+      "shortName": "HAI @ MAR",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "Mercedes-Benz Stadium",
+        "city": "Atlanta, Georgia",
+        "country": "USA"
+      },
+      "teams": [
+        {
+          "espnTeamId": "2869",
+          "fifaCode": "MAR",
+          "displayName": "Morocco",
+          "homeAway": "home",
+          "score": 4,
+          "winner": true,
+          "goalsFor": 4,
+          "goalsAgainst": 2,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "2654",
+          "fifaCode": "HAI",
+          "displayName": "Haiti",
+          "homeAway": "away",
+          "score": 2,
+          "winner": false,
+          "goalsFor": 2,
+          "goalsAgainst": 4,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "97",
+            "text": "Own Goal"
+          },
+          "clock": {
+            "value": 576,
+            "displayValue": "10'"
+          },
+          "team": {
+            "id": "2654"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": true,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "175149",
+              "displayName": "Yassine Bounou",
+              "shortName": "Y. Bounou",
+              "fullName": "Yassine Bounou",
+              "jersey": "1",
+              "team": {
+                "id": "2869"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/175149/yassine-bounou",
+                  "isHidden": false
+                }
+              ],
+              "position": "G"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 2302,
+            "displayValue": "39'"
+          },
+          "team": {
+            "id": "2869"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "240233",
+              "displayName": "Achraf Hakimi",
+              "shortName": "A. Hakimi",
+              "fullName": "Achraf Hakimi",
+              "jersey": "2",
+              "team": {
+                "id": "2869"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/240233/achraf-hakimi",
+                  "isHidden": false
+                }
+              ],
+              "position": "RB"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 2532,
+            "displayValue": "43'"
+          },
+          "team": {
+            "id": "2654"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "265915",
+              "displayName": "Wilson Isidor",
+              "shortName": "W. Isidor",
+              "fullName": "Wilson Isidor",
+              "jersey": "18",
+              "team": {
+                "id": "2654"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/265915/wilson-isidor",
+                  "isHidden": false
+                }
+              ],
+              "position": "RCF"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 2700,
+            "displayValue": "45'+1'"
+          },
+          "team": {
+            "id": "2869"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "304572",
+              "displayName": "Ismael Saibari",
+              "shortName": "I. Saibari",
+              "fullName": "Ismael Saibari",
+              "jersey": "11",
+              "team": {
+                "id": "2869"
+              },
+              "headshot": "https://a.espncdn.com/i/headshots/soccer/players/full/304572.png",
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/304572/ismael-saibari",
+                  "isHidden": false
+                }
+              ],
+              "position": "AM"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 4643,
+            "displayValue": "78'"
+          },
+          "team": {
+            "id": "2869"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "276139",
+              "displayName": "Soufiane Rahimi",
+              "shortName": "S. Rahimi",
+              "fullName": "Soufiane Rahimi",
+              "jersey": "9",
+              "team": {
+                "id": "2869"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/276139/soufiane-rahimi",
+                  "isHidden": false
+                }
+              ],
+              "position": "SUB"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 5312,
+            "displayValue": "89'"
+          },
+          "team": {
+            "id": "2869"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "379012",
+              "displayName": "Gessime Yassine",
+              "shortName": "G. Yassine",
+              "fullName": "Gessime Yassine",
+              "jersey": "16",
+              "team": {
+                "id": "2869"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/379012/gessime-yassine",
+                  "isHidden": false
+                }
+              ],
+              "position": "SUB"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": "Soufiane Rahimi and Gessime Yassine came off the bench to help Morocco rally for a 4-2 victory over Haiti on Wednesday and erase the Caribbean nation's hopes of a first ever point at the World Cup.",
+      "kickoff": "2026-06-24T22:00Z",
+      "stored_at": "2026-06-25T11:13:19.744Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760465",
+      "date": "2026-06-24T22:00Z",
+      "name": "Brazil at Scotland",
+      "shortName": "BRA @ SCO",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "Hard Rock Stadium",
+        "city": "Miami Gardens, Florida",
+        "country": "USA"
+      },
+      "teams": [
+        {
+          "espnTeamId": "580",
+          "fifaCode": "SCO",
+          "displayName": "Scotland",
+          "homeAway": "home",
+          "score": 0,
+          "winner": false,
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "205",
+          "fifaCode": "BRA",
+          "displayName": "Brazil",
+          "homeAway": "away",
+          "score": 3,
+          "winner": true,
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 405,
+            "displayValue": "7'"
+          },
+          "team": {
+            "id": "205"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "252107",
+              "displayName": "Vinícius Júnior",
+              "shortName": "Vinícius Júnior",
+              "fullName": "Vinícius Júnior ",
+              "jersey": "7",
+              "team": {
+                "id": "205"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/252107/vinicius-junior",
+                  "isHidden": false
+                }
+              ],
+              "position": "LF"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "137",
+            "text": "Goal - Header"
+          },
+          "clock": {
+            "value": 2700,
+            "displayValue": "45'+3'"
+          },
+          "team": {
+            "id": "205"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "252107",
+              "displayName": "Vinícius Júnior",
+              "shortName": "Vinícius Júnior",
+              "fullName": "Vinícius Júnior ",
+              "jersey": "7",
+              "team": {
+                "id": "205"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/252107/vinicius-junior",
+                  "isHidden": false
+                }
+              ],
+              "position": "LF"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 3595,
+            "displayValue": "60'"
+          },
+          "team": {
+            "id": "205"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "259902",
+              "displayName": "Matheus Cunha",
+              "shortName": "M. Cunha",
+              "fullName": "Matheus Cunha",
+              "jersey": "9",
+              "team": {
+                "id": "205"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/259902/matheus-cunha",
+                  "isHidden": false
+                }
+              ],
+              "position": "F"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": "Vinícius Júnior scored two goals, Matheus Cunha also scored and five-time World Cup champion Brazil beat Scotland 3-0 on Wednesday to advance the knockout round.",
+      "kickoff": "2026-06-24T22:00Z",
+      "stored_at": "2026-06-25T11:13:19.744Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760467",
+      "date": "2026-06-25T01:00Z",
+      "name": "Mexico at Czechia",
+      "shortName": "MEX @ CZE",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "Estadio Banorte",
+        "city": "Mexico City",
+        "country": "Mexico"
+      },
+      "teams": [
+        {
+          "espnTeamId": "450",
+          "fifaCode": "CZE",
+          "displayName": "Czechia",
+          "homeAway": "home",
+          "score": 0,
+          "winner": false,
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "203",
+          "fifaCode": "MEX",
+          "displayName": "Mexico",
+          "homeAway": "away",
+          "score": 3,
+          "winner": true,
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 3254,
+            "displayValue": "55'"
+          },
+          "team": {
+            "id": "203"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "379193",
+              "displayName": "Mateo Chávez",
+              "shortName": "M. Chávez",
+              "fullName": "Mateo Chávez",
+              "jersey": "20",
+              "team": {
+                "id": "203"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/379193/mateo-chavez",
+                  "isHidden": false
+                }
+              ],
+              "position": "LB"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 3631,
+            "displayValue": "61'"
+          },
+          "team": {
+            "id": "203"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "233075",
+              "displayName": "Julián Quiñones",
+              "shortName": "J. Quiñones",
+              "fullName": "Julián Quiñones",
+              "jersey": "16",
+              "team": {
+                "id": "203"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/233075/julian-quinones",
+                  "isHidden": false
+                }
+              ],
+              "position": "LF"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 5400,
+            "displayValue": "90'+4'"
+          },
+          "team": {
+            "id": "203"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "283827",
+              "displayName": "Álvaro Fidalgo",
+              "shortName": "Á. Fidalgo",
+              "fullName": "Álvaro Fidalgo",
+              "jersey": "8",
+              "team": {
+                "id": "203"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/283827/alvaro-fidalgo",
+                  "isHidden": false
+                }
+              ],
+              "position": "SUB"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": "Goals from Chavez, Quinones and Fidalgo saw Mexico eliminate Czechia from the World Cup.",
+      "kickoff": "2026-06-25T01:00Z",
+      "stored_at": "2026-06-25T11:13:19.744Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760466",
+      "date": "2026-06-25T01:00Z",
+      "name": "South Korea at South Africa",
+      "shortName": "KOR @ RSA",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "Estadio BBVA",
+        "city": "Guadalupe",
+        "country": "Mexico"
+      },
+      "teams": [
+        {
+          "espnTeamId": "467",
+          "fifaCode": "RSA",
+          "displayName": "South Africa",
+          "homeAway": "home",
+          "score": 1,
+          "winner": true,
+          "goalsFor": 1,
+          "goalsAgainst": 0,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "451",
+          "fifaCode": "KOR",
+          "displayName": "South Korea",
+          "homeAway": "away",
+          "score": 0,
+          "winner": false,
+          "goalsFor": 0,
+          "goalsAgainst": 1,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 3737,
+            "displayValue": "63'"
+          },
+          "team": {
+            "id": "467"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "335450",
+              "displayName": "Thapelo Maseko",
+              "shortName": "T. Maseko",
+              "fullName": "Thapelo Maseko",
+              "jersey": "12",
+              "team": {
+                "id": "467"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/335450/thapelo-maseko",
+                  "isHidden": false
+                }
+              ],
+              "position": "AM-R"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": "South Africa advanced to the knockout phase of the World Cup for the first time with a 1-0 victory over South Korea on Wednesday.",
+      "kickoff": "2026-06-25T01:00Z",
+      "stored_at": "2026-06-25T11:13:19.744Z",
       "rundown": {
         "published": false,
         "path": null,

@@ -19,6 +19,8 @@ type MetricKey =
   | "goals_against"
   | "golden_boot"
   | "golden_ball"
+  | "round_of_32"
+  | "most_goals_against"
   | "most_gpg"
   | "pen_wins";
 
@@ -29,6 +31,8 @@ const metricLabels: Array<[MetricKey, string]> = [
   ["pen_wins", "Pens"],
   ["golden_ball", "Golden Ball"],
   ["golden_boot", "Golden Boot"],
+  ["round_of_32", "Round of 32"],
+  ["most_goals_against", "Most GA"],
   ["most_gpg", "Most GPG"],
 ];
 
@@ -305,6 +309,7 @@ function renderScoringRules(): string {
     ["Penalty shootout win", `+${SCORING_VALUES.penaltyShootoutWin}`],
     ["World Cup winner", `+${SCORING_VALUES.worldCupWinner}`],
     ["Zero group points", `+${SCORING_VALUES.zeroGroupPoints}`],
+    ["Makes Round of 32", `+${SCORING_VALUES.roundOf32}`],
     ["Most goals against", `+${SCORING_VALUES.mostGoalsAgainst}`],
     ["Most goals per game", `+${SCORING_VALUES.mostGoalsPerGame}`],
     ["Top scorer", `+${SCORING_VALUES.topScorer}`],

@@ -4,6 +4,7 @@ import { EspnClient, type WorldCupMatch } from "../src/services/espnClient";
 import {
   recalculateLeaderboardFromMatches,
   type LeaderboardData,
+  type TournamentBonusByTeam,
 } from "../src/services/leaderboard";
 import {
   createEmptyMatchesData,
@@ -52,10 +53,14 @@ export async function updateLeaderboard(): Promise<UpdateLeaderboardResult> {
     storedMatches.matches,
     completedMatches
   );
+  const roundOf32Teams = await fetchRoundOf32Teams(client, schedule, leaderboard);
   const nextLeaderboard = recalculateLeaderboardFromMatches(
     leaderboard,
     matchesForScoring,
-    { updatedAt }
+    {
+      updatedAt,
+      bonusesByTeam: buildRoundOf32Bonuses(roundOf32Teams),
+    }
   ).data;
   const nextMatches = mergeStoredMatches(
     storedMatches,
@@ -72,6 +77,7 @@ export async function updateLeaderboard(): Promise<UpdateLeaderboardResult> {
   console.log(
     `Completed ESPN matches added or refreshed: ${completedMatches.length}`
   );
+  console.log(`Round of 32 teams from ESPN fixtures: ${roundOf32Teams.length}`);
   console.log(`Stored matches total: ${nextMatches.matches.length}`);
   console.log(`Updated ${leaderboardPath}`);
 
@@ -97,6 +103,58 @@ async function fetchDueMatches(
   );
 
   return fetchedMatches.filter((match) => dueEventIds.has(match.eventId));
+}
+
+async function fetchRoundOf32Teams(
+  client: EspnClient,
+  schedule: ScheduleData,
+  leaderboard: LeaderboardData
+): Promise<string[]> {
+  const roundOf32Fixtures = schedule.matches
+    .filter((match) => match.stage === "round-of-32")
+    .sort((a, b) => a.kickoff.localeCompare(b.kickoff));
+
+  if (roundOf32Fixtures.length === 0) {
+    return [];
+  }
+
+  const fixtureEventIds = new Set(
+    roundOf32Fixtures.map((match) => match.event_id)
+  );
+  const sweepTeamCodes = getSweepTeamCodes(leaderboard);
+  const firstDate = roundOf32Fixtures[0].kickoff.slice(0, 10);
+  const lastDate = roundOf32Fixtures[roundOf32Fixtures.length - 1].kickoff.slice(
+    0,
+    10
+  );
+  const fixtures = await client.getMatchesForDateRange(firstDate, lastDate);
+
+  return Array.from(
+    new Set(
+      fixtures
+        .filter((match) => fixtureEventIds.has(match.eventId))
+        .flatMap((match) => match.teams)
+        .map((team) => team.fifaCode)
+        .filter(
+          (fifaCode): fifaCode is string =>
+            fifaCode !== null && sweepTeamCodes.has(fifaCode)
+        )
+    )
+  ).sort((a, b) => a.localeCompare(b));
+}
+
+function buildRoundOf32Bonuses(teamCodes: string[]): TournamentBonusByTeam {
+  return Object.fromEntries(
+    teamCodes.map((fifaCode) => [fifaCode, { hasReachedRoundOf32: true }])
+  );
+}
+
+function getSweepTeamCodes(leaderboard: LeaderboardData): Set<string> {
+  return new Set(
+    leaderboard.leaderboard.flatMap((participant) =>
+      participant.teams.map((team) => team.fifa_code)
+    )
+  );
 }
 
 function mergeMatchesForScoring(
