@@ -2,22 +2,22 @@
   "leaderboard": [
     {
       "participant": "Alice",
-      "position": 4,
-      "previous_position": 4,
+      "position": 2,
+      "previous_position": 2,
       "movement": 0,
-      "total_points": 18,
+      "total_points": 23,
       "teams": [
         {
           "country": "Norway",
           "fifa_code": "NOR",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png",
-          "points": 6,
+          "points": 11,
           "matches_played": 2,
           "wins": 2,
           "red_cards": 0,
           "goals_against": 3,
           "golden_ball": 0,
-          "most_gpg": 0,
+          "most_gpg": 1,
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
@@ -91,8 +91,8 @@
     },
     {
       "participant": "Ben",
-      "position": 9,
-      "previous_position": 9,
+      "position": 10,
+      "previous_position": 10,
       "movement": 0,
       "total_points": 7,
       "teams": [
@@ -180,8 +180,8 @@
     },
     {
       "participant": "EJ",
-      "position": 5,
-      "previous_position": 5,
+      "position": 6,
+      "previous_position": 6,
       "movement": 0,
       "total_points": 17,
       "teams": [
@@ -269,10 +269,10 @@
     },
     {
       "participant": "Sam",
-      "position": 10,
-      "previous_position": 10,
+      "position": 9,
+      "previous_position": 9,
       "movement": 0,
-      "total_points": 6,
+      "total_points": 9,
       "teams": [
         {
           "country": "Portugal",
@@ -294,11 +294,11 @@
           "country": "Ecuador",
           "fifa_code": "ECU",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
-          "points": 0,
-          "matches_played": 2,
-          "wins": 0,
+          "points": 3,
+          "matches_played": 3,
+          "wins": 1,
           "red_cards": 0,
-          "goals_against": 1,
+          "goals_against": 2,
           "golden_ball": 0,
           "most_gpg": 0,
           "pen_wins": 0,
@@ -447,22 +447,22 @@
     },
     {
       "participant": "Fearghal",
-      "position": 3,
-      "previous_position": 2,
-      "movement": -1,
+      "position": 4,
+      "previous_position": 4,
+      "movement": 0,
       "total_points": 22,
       "teams": [
         {
           "country": "Germany",
           "fifa_code": "GER",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
-          "points": 13,
-          "matches_played": 2,
+          "points": 8,
+          "matches_played": 3,
           "wins": 2,
           "red_cards": 0,
-          "goals_against": 2,
+          "goals_against": 4,
           "golden_ball": 0,
-          "most_gpg": 1,
+          "most_gpg": 0,
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
@@ -504,9 +504,9 @@
           "country": "Côte d'Ivoire",
           "fifa_code": "CIV",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/civ.png",
-          "points": 3,
-          "matches_played": 2,
-          "wins": 1,
+          "points": 8,
+          "matches_played": 3,
+          "wins": 2,
           "red_cards": 0,
           "goals_against": 2,
           "golden_ball": 0,
@@ -514,7 +514,7 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 1
         },
         {
           "country": "Uzbekistan",
@@ -536,22 +536,22 @@
     },
     {
       "participant": "Romy",
-      "position": 7,
-      "previous_position": 7,
+      "position": 5,
+      "previous_position": 5,
       "movement": 0,
-      "total_points": 14,
+      "total_points": 19,
       "teams": [
         {
           "country": "Netherlands",
           "fifa_code": "NED",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png",
-          "points": 3,
+          "points": 8,
           "matches_played": 2,
           "wins": 1,
           "red_cards": 0,
           "goals_against": 3,
           "golden_ball": 0,
-          "most_gpg": 0,
+          "most_gpg": 1,
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
@@ -610,10 +610,10 @@
           "fifa_code": "CUW",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cuw.png",
           "points": 0,
-          "matches_played": 2,
+          "matches_played": 3,
           "wins": 0,
           "red_cards": 0,
-          "goals_against": 7,
+          "goals_against": 9,
           "golden_ball": 0,
           "most_gpg": 0,
           "pen_wins": 0,
@@ -625,8 +625,8 @@
     },
     {
       "participant": "Jonathan",
-      "position": 6,
-      "previous_position": 6,
+      "position": 7,
+      "previous_position": 7,
       "movement": 0,
       "total_points": 15,
       "teams": [
@@ -699,10 +699,10 @@
           "fifa_code": "CUW",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/cuw.png",
           "points": 0,
-          "matches_played": 2,
+          "matches_played": 3,
           "wins": 0,
           "red_cards": 0,
-          "goals_against": 7,
+          "goals_against": 9,
           "golden_ball": 0,
           "most_gpg": 0,
           "pen_wins": 0,
@@ -803,9 +803,9 @@
     },
     {
       "participant": "Paul",
-      "position": 2,
+      "position": 3,
       "previous_position": 3,
-      "movement": 1,
+      "movement": 0,
       "total_points": 23,
       "teams": [
         {
@@ -891,7 +891,7 @@
       ]
     }
   ],
-  "last_updated": "2026-06-25T19:02:33.359Z",
+  "last_updated": "2026-06-25T22:06:51.944Z",
   "processed_events": [
     "760415",
     "760414",
@@ -946,6 +946,8 @@
     "760464",
     "760465",
     "760467",
-    "760466"
+    "760466",
+    "760473",
+    "760468"
   ]
 }

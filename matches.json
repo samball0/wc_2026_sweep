@@ -4,7 +4,7 @@
     "provider": "espn",
     "league": "fifa.world"
   },
-  "updated_at": "2026-06-25T19:02:33.359Z",
+  "updated_at": "2026-06-25T22:06:51.944Z",
   "matches": [
     {
       "eventId": "760415",
@@ -11069,6 +11069,360 @@
       "headline": "South Africa advanced to the knockout phase of the World Cup for the first time with a 1-0 victory over South Korea on Wednesday.",
       "kickoff": "2026-06-25T01:00Z",
       "stored_at": "2026-06-25T11:13:19.744Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760473",
+      "date": "2026-06-25T20:00Z",
+      "name": "Ivory Coast at Curaçao",
+      "shortName": "CIV @ CUW",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "Lincoln Financial Field",
+        "city": "Philadelphia, Pennsylvania",
+        "country": "USA"
+      },
+      "teams": [
+        {
+          "espnTeamId": "11678",
+          "fifaCode": "CUW",
+          "displayName": "Curaçao",
+          "homeAway": "home",
+          "score": 0,
+          "winner": false,
+          "goalsFor": 0,
+          "goalsAgainst": 2,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "4789",
+          "fifaCode": "CIV",
+          "displayName": "Ivory Coast",
+          "homeAway": "away",
+          "score": 2,
+          "winner": true,
+          "goalsFor": 2,
+          "goalsAgainst": 0,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 364,
+            "displayValue": "7'"
+          },
+          "team": {
+            "id": "4789"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "210397",
+              "displayName": "Nicolas Pépé",
+              "shortName": "N. Pépé",
+              "fullName": "Nicolas Pépé",
+              "jersey": "19",
+              "team": {
+                "id": "4789"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/210397/nicolas-pepe",
+                  "isHidden": false
+                }
+              ],
+              "position": "AM"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 3792,
+            "displayValue": "64'"
+          },
+          "team": {
+            "id": "4789"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "210397",
+              "displayName": "Nicolas Pépé",
+              "shortName": "N. Pépé",
+              "fullName": "Nicolas Pépé",
+              "jersey": "19",
+              "team": {
+                "id": "4789"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/210397/nicolas-pepe",
+                  "isHidden": false
+                }
+              ],
+              "position": "AM"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": null,
+      "kickoff": "2026-06-25T20:00Z",
+      "stored_at": "2026-06-25T22:06:37.259Z",
+      "rundown": {
+        "published": false,
+        "path": null,
+        "published_at": null
+      }
+    },
+    {
+      "eventId": "760468",
+      "date": "2026-06-25T20:00Z",
+      "name": "Germany at Ecuador",
+      "shortName": "GER @ ECU",
+      "stage": "group-stage",
+      "completed": true,
+      "status": {
+        "state": "post",
+        "description": "Full Time",
+        "detail": "FT"
+      },
+      "venue": {
+        "name": "MetLife Stadium",
+        "city": "East Rutherford, New Jersey",
+        "country": "USA"
+      },
+      "teams": [
+        {
+          "espnTeamId": "209",
+          "fifaCode": "ECU",
+          "displayName": "Ecuador",
+          "homeAway": "home",
+          "score": 2,
+          "winner": true,
+          "goalsFor": 2,
+          "goalsAgainst": 1,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 3,
+          "sweep_points_breakdown": {
+            "win": 3,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        },
+        {
+          "espnTeamId": "481",
+          "fifaCode": "GER",
+          "displayName": "Germany",
+          "homeAway": "away",
+          "score": 1,
+          "winner": false,
+          "goalsFor": 1,
+          "goalsAgainst": 2,
+          "redCards": 0,
+          "penaltyShootoutWin": false,
+          "sweep_points_gained": 0,
+          "sweep_points_breakdown": {
+            "win": 0,
+            "red_cards": 0,
+            "penalty_shootout_win": 0
+          }
+        }
+      ],
+      "goals": [
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 109,
+            "displayValue": "2'"
+          },
+          "team": {
+            "id": "481"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "202641",
+              "displayName": "Leroy Sané",
+              "shortName": "L. Sané",
+              "fullName": "Leroy Sané",
+              "jersey": "19",
+              "team": {
+                "id": "481"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/202641/leroy-sane",
+                  "isHidden": false
+                }
+              ],
+              "position": "RM"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "70",
+            "text": "Goal"
+          },
+          "clock": {
+            "value": 506,
+            "displayValue": "9'"
+          },
+          "team": {
+            "id": "209"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "318090",
+              "displayName": "Nilson Angulo",
+              "shortName": "N. Angulo",
+              "fullName": "Nilson Angulo",
+              "jersey": "20",
+              "team": {
+                "id": "209"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/318090/nilson-angulo",
+                  "isHidden": false
+                }
+              ],
+              "position": "LM"
+            }
+          ]
+        },
+        {
+          "type": {
+            "id": "173",
+            "text": "Goal - Volley"
+          },
+          "clock": {
+            "value": 4619,
+            "displayValue": "77'"
+          },
+          "team": {
+            "id": "209"
+          },
+          "scoreValue": 1,
+          "scoringPlay": true,
+          "redCard": false,
+          "yellowCard": false,
+          "penaltyKick": false,
+          "ownGoal": false,
+          "shootout": false,
+          "athletesInvolved": [
+            {
+              "id": "277352",
+              "displayName": "Gonzalo Plata",
+              "shortName": "G. Plata",
+              "fullName": "Gonzalo Plata",
+              "jersey": "19",
+              "team": {
+                "id": "209"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "playercard",
+                    "desktop",
+                    "athlete"
+                  ],
+                  "href": "https://www.espn.com/soccer/player/_/id/277352/gonzalo-plata",
+                  "isHidden": false
+                }
+              ],
+              "position": "CF-R"
+            }
+          ]
+        }
+      ],
+      "redCards": [],
+      "headline": null,
+      "kickoff": "2026-06-25T20:00Z",
+      "stored_at": "2026-06-25T22:06:37.259Z",
       "rundown": {
         "published": false,
         "path": null,
