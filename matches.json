@@ -4,7 +4,7 @@
     "provider": "espn",
     "league": "fifa.world"
   },
-  "updated_at": "2026-06-25T22:06:51.944Z",
+  "updated_at": "2026-06-25T22:19:58.514Z",
   "matches": [
     {
       "eventId": "760415",
@@ -11221,9 +11221,9 @@
         }
       ],
       "redCards": [],
-      "headline": null,
+      "headline": "A Nicolas Pépé brace powered Ivory Coast to a 2-0 win over Curacao. ",
       "kickoff": "2026-06-25T20:00Z",
-      "stored_at": "2026-06-25T22:06:37.259Z",
+      "stored_at": "2026-06-25T22:18:35.704Z",
       "rundown": {
         "published": false,
         "path": null,
@@ -11420,9 +11420,9 @@
         }
       ],
       "redCards": [],
-      "headline": null,
+      "headline": "Ecuador produced a rousing fightback to come from behind and beat Germany 2-1 in their final Group E match in New Jersey to put themselves into the last 32 of the World Cup.",
       "kickoff": "2026-06-25T20:00Z",
-      "stored_at": "2026-06-25T22:06:37.259Z",
+      "stored_at": "2026-06-25T22:18:35.704Z",
       "rundown": {
         "published": false,
         "path": null,

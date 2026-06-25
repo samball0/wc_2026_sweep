@@ -21,7 +21,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 7
         },
         {
           "country": "Morocco",
@@ -37,7 +40,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "Paraguay",
@@ -53,7 +59,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Tunisia",
@@ -69,7 +78,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 1
         },
         {
           "country": "Congo DR",
@@ -85,7 +97,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 1
         }
       ]
     },
@@ -110,7 +125,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 1
         },
         {
           "country": "Uruguay",
@@ -126,7 +144,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 3
         },
         {
           "country": "Egypt",
@@ -142,7 +163,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 4
         },
         {
           "country": "Algeria",
@@ -158,7 +182,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Jordan",
@@ -174,7 +201,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 2
         }
       ]
     },
@@ -199,7 +229,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 4
         },
         {
           "country": "Switzerland",
@@ -215,7 +248,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 7
         },
         {
           "country": "Australia",
@@ -231,7 +267,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Scotland",
@@ -247,7 +286,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 1
         },
         {
           "country": "Saudi Arabia",
@@ -263,16 +305,19 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 1
         }
       ]
     },
     {
       "participant": "Sam",
-      "position": 9,
-      "previous_position": 9,
+      "position": 8,
+      "previous_position": 8,
       "movement": 0,
-      "total_points": 9,
+      "total_points": 14,
       "teams": [
         {
           "country": "Portugal",
@@ -288,7 +333,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "Ecuador",
@@ -304,7 +352,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Austria",
@@ -320,7 +371,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 3
         },
         {
           "country": "IR Iran",
@@ -336,13 +390,16 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Haiti",
           "fifa_code": "HAI",
           "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
-          "points": 0,
+          "points": 5,
           "matches_played": 3,
           "wins": 0,
           "red_cards": 0,
@@ -352,14 +409,17 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 3,
+          "zero_group_points": 1,
+          "goals_for": 2
         }
       ]
     },
     {
       "participant": "Sorcha",
-      "position": 8,
-      "previous_position": 8,
+      "position": 9,
+      "previous_position": 9,
       "movement": 0,
       "total_points": 11,
       "teams": [
@@ -377,7 +437,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 4
         },
         {
           "country": "Senegal",
@@ -393,7 +456,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 3
         },
         {
           "country": "Korea Republic",
@@ -409,7 +475,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "New Zealand",
@@ -425,7 +494,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 3
         },
         {
           "country": "Qatar",
@@ -441,7 +513,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 1,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 2
         }
       ]
     },
@@ -466,7 +541,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 10
         },
         {
           "country": "Colombia",
@@ -482,7 +560,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 4
         },
         {
           "country": "Türkiye",
@@ -498,7 +579,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 0
         },
         {
           "country": "Côte d'Ivoire",
@@ -514,7 +598,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 4
         },
         {
           "country": "Uzbekistan",
@@ -530,7 +617,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 1
         }
       ]
     },
@@ -555,7 +645,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 7
         },
         {
           "country": "USA",
@@ -571,7 +664,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "Czechia",
@@ -587,7 +683,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Ghana",
@@ -603,7 +702,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 1
         },
         {
           "country": "Curaçao",
@@ -619,7 +721,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 1
         }
       ]
     },
@@ -644,7 +749,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 7
         },
         {
           "country": "Croatia",
@@ -660,7 +768,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 3
         },
         {
           "country": "Bosnia and Herzegovina",
@@ -676,7 +787,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 5
         },
         {
           "country": "Iraq",
@@ -692,7 +806,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 1
         },
         {
           "country": "Curaçao",
@@ -708,7 +825,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 1
         }
       ]
     },
@@ -733,7 +853,10 @@
           "pen_wins": 0,
           "golden_boot": 1,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 5
         },
         {
           "country": "Japan",
@@ -749,7 +872,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "Sweden",
@@ -765,7 +891,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "South Africa",
@@ -781,7 +910,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 2
         },
         {
           "country": "Cabo Verde",
@@ -797,7 +929,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 2
         }
       ]
     },
@@ -822,7 +957,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "Mexico",
@@ -838,7 +976,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 6
         },
         {
           "country": "Canada",
@@ -854,7 +995,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 1
+          "round_of_32": 1,
+          "losses": 1,
+          "zero_group_points": 0,
+          "goals_for": 8
         },
         {
           "country": "Panama",
@@ -870,7 +1014,10 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 2,
+          "zero_group_points": 0,
+          "goals_for": 0
         },
         {
           "country": "Cabo Verde",
@@ -886,12 +1033,15 @@
           "pen_wins": 0,
           "golden_boot": 0,
           "most_goals_against": 0,
-          "round_of_32": 0
+          "round_of_32": 0,
+          "losses": 0,
+          "zero_group_points": 0,
+          "goals_for": 2
         }
       ]
     }
   ],
-  "last_updated": "2026-06-25T22:06:51.944Z",
+  "last_updated": "2026-06-25T22:19:58.514Z",
   "processed_events": [
     "760415",
     "760414",

@@ -15,8 +15,10 @@ import "./styles.css";
 
 type MetricKey =
   | "wins"
+  | "losses"
   | "red_cards"
   | "goals_against"
+  | "zero_group_points"
   | "golden_boot"
   | "golden_ball"
   | "round_of_32"
@@ -26,8 +28,10 @@ type MetricKey =
 
 const metricLabels: Array<[MetricKey, string]> = [
   ["wins", "Wins"],
+  ["losses", "Losses"],
   ["red_cards", "Reds"],
   ["goals_against", "GA"],
+  ["zero_group_points", "Zero group pts"],
   ["pen_wins", "Pens"],
   ["golden_ball", "Golden Ball"],
   ["golden_boot", "Golden Boot"],
@@ -142,6 +146,7 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
                 <th class="num">MP</th>
                 <th class="num">W</th>
                 <th class="num">RC</th>
+                <th class="num">GF</th>
                 <th class="num">GA</th>
               </tr>
             </thead>
@@ -194,6 +199,7 @@ function renderTeamRow(row: TeamStanding): string {
       <td class="num">${row.matches_played}</td>
       <td class="num">${row.wins}</td>
       <td class="num">${row.red_cards}</td>
+      <td class="num">${row.goals_for}</td>
       <td class="num">${row.goals_against}</td>
     </tr>
   `;

@@ -29,6 +29,7 @@ export type TeamScoringInput = {
   fifaCode: string;
   matchesPlayed: number;
   wins: number;
+  losses: number;
   redCards: number;
   goalsFor: number;
   goalsAgainst: number;
@@ -54,6 +55,7 @@ export type TeamPointsBreakdown = {
   totalPoints: number;
   matchesPlayed: number;
   wins: number;
+  losses: number;
   redCards: number;
   goalsFor: number;
   goalsAgainst: number;
@@ -69,8 +71,11 @@ export type LeaderboardTeamRow = {
   points: number;
   matches_played: number;
   wins: number;
+  losses: number;
   red_cards: number;
+  goals_for: number;
   goals_against: number;
+  zero_group_points: number;
   golden_boot?: number;
   golden_ball: number;
   round_of_32: number;
@@ -93,6 +98,7 @@ export type MatchTeamDelta = {
   fifaCode: string;
   matchesPlayed: number;
   wins: number;
+  losses: number;
   redCards: number;
   goalsFor: number;
   goalsAgainst: number;
@@ -117,7 +123,7 @@ export function calculateTeamPoints(
       SCORING_VALUES.worldCupWinner
     ),
     zeroGroupPoints: metric(
-      input.tournamentComplete && input.groupPoints === 0 ? 1 : 0,
+      input.matchesPlayed === 3 && input.losses === 3 ? 1 : 0,
       SCORING_VALUES.zeroGroupPoints
     ),
     roundOf32: metric(
@@ -151,6 +157,7 @@ export function calculateTeamPoints(
     ),
     matchesPlayed: input.matchesPlayed,
     wins: input.wins,
+    losses: input.losses,
     redCards: input.redCards,
     goalsFor: input.goalsFor,
     goalsAgainst: input.goalsAgainst,
@@ -174,6 +181,7 @@ export function aggregateTeamInputFromMatches(
     fifaCode,
     matchesPlayed: sum(deltas, "matchesPlayed"),
     wins: sum(deltas, "wins"),
+    losses: sum(deltas, "losses"),
     redCards: sum(deltas, "redCards"),
     goalsFor: sum(deltas, "goalsFor"),
     goalsAgainst: sum(deltas, "goalsAgainst"),
@@ -204,6 +212,7 @@ export function matchToTeamDeltas(match: WorldCupMatch): MatchTeamDelta[] {
       fifaCode: team.fifaCode!,
       matchesPlayed: 1,
       wins: team.winner ? 1 : 0,
+      losses: team.goalsFor < team.goalsAgainst ? 1 : 0,
       redCards: team.redCards,
       goalsFor: team.goalsFor,
       goalsAgainst: team.goalsAgainst,
@@ -368,8 +377,11 @@ function applyBreakdownToTeamRow(
     points: breakdown.totalPoints,
     matches_played: breakdown.matchesPlayed,
     wins: breakdown.wins,
+    losses: breakdown.losses,
     red_cards: breakdown.redCards,
+    goals_for: breakdown.goalsFor,
     goals_against: breakdown.goalsAgainst,
+    zero_group_points: breakdown.metrics.zeroGroupPoints.count,
     golden_boot: goldenBootCount,
     golden_ball: breakdown.metrics.goldenBall.count,
     round_of_32: breakdown.metrics.roundOf32.count,
@@ -412,8 +424,9 @@ function teamRowToScoringInput(team: LeaderboardTeamRow): TeamScoringInput {
     fifaCode: team.fifa_code,
     matchesPlayed: team.matches_played,
     wins: team.wins,
+    losses: team.losses,
     redCards: team.red_cards,
-    goalsFor: 0,
+    goalsFor: team.goals_for,
     goalsAgainst: team.goals_against,
     penaltyShootoutWins: team.pen_wins,
     hasReachedRoundOf32: team.round_of_32 > 0,
